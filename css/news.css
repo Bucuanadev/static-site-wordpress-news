@@ -1,0 +1,21 @@
+/* Conteúdo completo do arquivo news.css deste repositório */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    /* ... outros estilos ... */
+}
+.news-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    /* ... outros estilos ... */
+}
+.news-image {
+    height: 200px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+/* ... etc ... */
+
